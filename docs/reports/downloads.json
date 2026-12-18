@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "snapshotDay": "2026-12-17",
-  "collectedAt": "2026-12-17T14:29:43.994Z",
+  "snapshotDay": "2026-12-18",
+  "collectedAt": "2026-12-18T14:09:48.077Z",
   "package": "rss-pal-dsh",
   "repository": "morefreeze/dsh-plugin-rss-pal",
   "window": {
-    "start": "2026-11-17",
-    "end": "2026-12-16",
+    "start": "2026-11-18",
+    "end": "2026-12-17",
     "days": 30
   },
   "interpretation": {
@@ -18,12 +18,8 @@
   },
   "npm": {
     "status": "ok",
-    "totalDownloads": 929,
+    "totalDownloads": 795,
     "daily": [
-      {
-        "day": "2026-11-17",
-        "downloads": 163
-      },
       {
         "day": "2026-11-18",
         "downloads": 44
@@ -139,6 +135,10 @@
       {
         "day": "2026-12-16",
         "downloads": 33
+      },
+      {
+        "day": "2026-12-17",
+        "downloads": 29
       }
     ]
   },
@@ -151,7 +151,7 @@
     },
     "releases": {
       "status": "ok",
-      "totalAssetDownloads": 414,
+      "totalAssetDownloads": 419,
       "assets": [
         {
           "id": 757530647,
@@ -169,7 +169,7 @@
           "id": 739557924,
           "release": "v0.1.1",
           "name": "rss-pal-dsh-0.1.1.tgz",
-          "downloadCount": 386
+          "downloadCount": 391
         },
         {
           "id": 739557919,
